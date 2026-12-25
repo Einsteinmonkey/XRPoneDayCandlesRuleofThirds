@@ -4,13 +4,13 @@
 |---|---:|
 | Symbol | XRP-USDT |
 | Interval | 1Dutc |
-| Candle date UTC | 2026-12-23 |
-| High | 0.78 |
-| Low | 0.7536 |
-| Range | 0.0264 |
-| One Third | 0.0088 |
-| Level 1 | 0.7624 |
-| Level 2 / Middle | 0.7712 |
-| Level 3 / High Average | 0.78 |
+| Candle date UTC | 2026-12-24 |
+| High | 0.8258 |
+| Low | 0.7718 |
+| Range | 0.054 |
+| One Third | 0.018 |
+| Level 1 | 0.7898 |
+| Level 2 / Middle | 0.8078 |
+| Level 3 / High Average | 0.8258 |
 | Data Source | OKX public candles |
-| Calculated at UTC | 2026-12-24T06:05:43.827266+00:00 |
+| Calculated at UTC | 2026-12-25T06:00:08.119263+00:00 |
